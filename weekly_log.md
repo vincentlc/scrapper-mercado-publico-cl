@@ -5,3 +5,4 @@
 - 2026-11-16 22:08 UTC | total_ofertas=37428 | fecha_publicacion_mas_reciente=16/11/2026 | ultima_corrida_update_offers=success
 - 2026-11-23 23:57 UTC | total_ofertas=39916 | fecha_publicacion_mas_reciente=23/11/2026 | ultima_corrida_update_offers=success
 - 2026-12-01 02:14 UTC | total_ofertas=42281 | fecha_publicacion_mas_reciente=30/11/2026 | ultima_corrida_update_offers=success
+- 2026-12-08 02:05 UTC | total_ofertas=44456 | fecha_publicacion_mas_reciente=07/12/2026 | ultima_corrida_update_offers=success
